@@ -45,7 +45,7 @@
 </main>
 <script>
   // Same endpoint as app.js. Keep this in sync if the URL changes.
-  var API_URL = '';
+  var API_URL = 'https://script.google.com/macros/s/AKfycbzNL9P0RvHMO0yxL5JsBcgDCsMZODfhxqwzXHx1Y2cDE7HUO2yof3DCDGg1Sy-dkd6IOw/exec';
   var $ = function (id) { return document.getElementById(id); };
   $('load').addEventListener('click', function () {
     if (!API_URL) { $('msg').textContent = 'Backend URL is not set in app.js yet.'; return; }
